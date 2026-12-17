@@ -1,0 +1,25 @@
+{
+  "launch": "2027-01-01T00:00:00+01:00",
+  "modules": [
+    {"n": "Data del mercado", "d": "Índices, divisas, materias primas y cripto en una sola vista. Se acabó saltar entre diez pestañas.", "l": ["Cotizaciones y gráficos en tiempo real", "Calendario macro filtrado a tus activos", "Mapa de sesiones: Asia, Londres y Nueva York"], "video": ""},
+    {"n": "Oro al instante", "d": "El XAU/USD siempre a la vista, con los niveles clave de la comunidad y alertas antes de que llegue el precio.", "l": ["Cotización del oro continua", "Niveles y zonas de la comunidad Rise", "Alertas de precio y de noticias"], "video": ""},
+    {"n": "Estudio de mercado", "d": "Cada semana, el análisis del equipo Rise dentro de tu terminal: sesgo, zonas y eventos que importan.", "l": ["Sesgo semanal por activo, con su porqué", "Zonas clave marcadas en tu gráfico", "Agenda de eventos que mueven el oro"], "video": ""},
+    {"n": "Agente IA personal", "d": "Se conecta a tu cuenta de MT5, estudia cada operación y te dice lo que nadie te ha dicho sobre tu forma de operar.", "l": ["Informes personalizados de tu avance", "Tus errores repetidos, detectados", "Estudio completo de tu operativa"], "video": ""},
+    {"n": "Puntos y mejoras", "d": "Cada operación con plan suma Rise Points. Subes de nivel y desbloqueas mejoras para tu terminal. Aquí se premia la disciplina.", "l": ["Rise Points por respetar tu plan y tu stop", "Niveles de Recién llegado a Leyenda Rise", "Mejoras para tu casa, tu app y tu terminal"], "video": ""}
+  ],
+  "steps": [
+    {"at": "2026-12-18T10:00:00+01:00", "pct": 2,  "t": "Iniciando Rise Terminal", "b": "Iniciando RISE TERMINAL… 2 %"},
+    {"at": "2026-12-19T10:00:00+01:00", "pct": 8,  "t": "Cargando módulos", "b": "Hay cinco módulos en cola. ¿Adivinas cuáles?"},
+    {"at": "2026-12-20T10:00:00+01:00", "pct": 20, "mod": 0, "t": "Módulo 1 cargado", "b": "Data del mercado: todo el mercado en una sola pantalla."},
+    {"at": "2026-12-21T10:00:00+01:00", "pct": 26, "t": "Reto de la comunidad", "b": "Ayuda a cargar el módulo 2 antes de tiempo."},
+    {"at": "2026-12-22T10:00:00+01:00", "pct": 40, "mod": 1, "t": "Módulo 2 cargado", "b": "Oro al instante: el XAU/USD siempre a la vista."},
+    {"at": "2026-12-23T10:00:00+01:00", "pct": 46, "t": "Crea tu tarjeta de trader", "b": "Seis preguntas. Será tu perfil el 1 de enero."},
+    {"at": "2026-12-24T10:00:00+01:00", "pct": 50, "t": "Pausa navideña", "b": "La terminal descansa. Felices fiestas, comunidad."},
+    {"at": "2026-12-26T10:00:00+01:00", "pct": 60, "mod": 2, "t": "Módulo 3 cargado", "b": "Estudio de mercado: el análisis del equipo Rise, cada semana."},
+    {"at": "2026-12-27T10:00:00+01:00", "pct": 80, "mod": 3, "t": "Módulo 4 cargado", "b": "Tu agente IA quiere conocerte."},
+    {"at": "2026-12-28T10:00:00+01:00", "pct": 86, "t": "Llaves de fundador", "b": "Completa tus misiones y entra el primero el 1 de enero."},
+    {"at": "2026-12-29T10:00:00+01:00", "pct": 95, "mod": 4, "t": "Módulo 5 cargado", "b": "Puntos y mejoras: aquí se premia la disciplina."},
+    {"at": "2026-12-30T10:00:00+01:00", "pct": 99, "t": "Falta una cosa: tú", "b": "Mañana, 23:45, en directo."},
+    {"at": "2027-01-01T00:00:00+01:00", "pct": 100, "t": "Rise Terminal en línea", "b": "Bienvenido a casa. Conecta tu MT5 y empecemos."}
+  ]
+}
